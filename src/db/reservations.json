@@ -1,4 +1,5 @@
 [
+<<<<<<< HEAD
     {
       "id": "RES-0001",
       "vueloId": "VUELO-0002",
@@ -27,3 +28,33 @@
       "creadaEl": "2025-10-22T00:29:16.991Z"
     }
   ]
+=======
+  {
+    "id": "RES-0001",
+    "vueloId": "VUELO-0002",
+    "pasajero": {
+      "nombre": "Camilo",
+      "email": "ca@milo.com.ar"
+    },
+    "estado": "ACTIVA",
+    "creadaEl": "2025-10-22T00:28:53.357Z",
+    "historial": [
+      {
+        "deVueloId": "VUELO-0001",
+        "aVueloId": "VUELO-0002",
+        "fecha": "2025-10-22T00:29:42.201Z"
+      }
+    ]
+  },
+  {
+    "id": "RES-0002",
+    "vueloId": "VUELO-0001",
+    "pasajero": {
+      "nombre": "santiago",
+      "email": "san@tiago.com"
+    },
+    "estado": "ACTIVA",
+    "creadaEl": "2025-10-22T00:29:16.991Z"
+  }
+]
+>>>>>>> 1617b38f3c4ee14304c4c7ef85b19b76055e6e4a

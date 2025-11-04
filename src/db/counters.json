@@ -1,4 +1,8 @@
 {
+<<<<<<< HEAD
   "vuelos": 4,
+=======
+  "vuelos": 3,
+>>>>>>> 1617b38f3c4ee14304c4c7ef85b19b76055e6e4a
   "reservas": 2
 }
